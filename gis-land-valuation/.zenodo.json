@@ -1,0 +1,17 @@
+{
+  "title": "A GIS and ML-Based Land Parcel Valuation System for Decision Support",
+  "upload_type": "software",
+  "description": "<p>CME434 Geographic Information Systems, Department of Computer Engineering, Karabük University.</p><p><b>Project:</b> A GIS and ML-Based Land Parcel Valuation System for Decision Support.</p><p><b>Group members:</b> [Üye 1 Ad Soyad - Öğrenci No]; [Üye 2 Ad Soyad - Öğrenci No]; [Üye 3 Ad Soyad - Öğrenci No]; [Üye 4 Ad Soyad - Öğrenci No].</p><p><b>Supervisor:</b> Dr. Öğr. Üyesi Sohaib K. M. Abujayyab.</p><p>Offline GIS + machine-learning decision-support system for land parcel unit prices (TL/m²). Predictions are decision-support guidance only and are NOT an official appraisal by a licensed valuation expert. The archive contains no seller names, phone numbers, listing URLs or listing numbers.</p>",
+  "creators": [
+    {"name": "[Üye 1 Ad Soyad - Öğrenci No]", "affiliation": "Karabük University, Department of Computer Engineering"},
+    {"name": "[Üye 2 Ad Soyad - Öğrenci No]", "affiliation": "Karabük University, Department of Computer Engineering"},
+    {"name": "[Üye 3 Ad Soyad - Öğrenci No]", "affiliation": "Karabük University, Department of Computer Engineering"},
+    {"name": "[Üye 4 Ad Soyad - Öğrenci No]", "affiliation": "Karabük University, Department of Computer Engineering"}
+  ],
+  "contributors": [
+    {"name": "Abujayyab, Sohaib K. M.", "type": "Supervisor", "affiliation": "Karabük University, Department of Computer Engineering"}
+  ],
+  "keywords": ["GIS", "land valuation", "machine learning", "spatial autocorrelation", "SHAP", "Streamlit", "Türkiye"],
+  "license": "mit",
+  "language": "eng"
+}
